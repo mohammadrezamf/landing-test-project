@@ -1,0 +1,17 @@
+<svg width="26" height="23" viewBox="0 0 26 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g filter="url(#filter0_d_2062_300)">
+        <path d="M22.0006 7.50042C22.0006 7.69933 21.9216 7.89009 21.7809 8.03075C21.6403 8.1714 21.4495 8.25042 21.2506 8.25042H6.5609L12.0312 13.7198C12.1009 13.7895 12.1562 13.8722 12.1939 13.9632C12.2316 14.0543 12.251 14.1519 12.251 14.2504C12.251 14.349 12.2316 14.4465 12.1939 14.5376C12.1562 14.6286 12.1009 14.7114 12.0312 14.781C11.9615 14.8507 11.8788 14.906 11.7878 14.9437C11.6967 14.9814 11.5991 15.0008 11.5006 15.0008C11.402 15.0008 11.3045 14.9814 11.2134 14.9437C11.1224 14.906 11.0396 14.8507 10.97 14.781L4.21996 8.03104C4.15023 7.96139 4.09491 7.87867 4.05717 7.78762C4.01943 7.69657 4 7.59898 4 7.50042C4 7.40185 4.01943 7.30426 4.05717 7.21321C4.09491 7.12216 4.15023 7.03945 4.21996 6.96979L10.97 0.219792C11.1107 0.0790615 11.3016 -1.48284e-09 11.5006 0C11.6996 1.48284e-09 11.8905 0.0790615 12.0312 0.219792C12.1719 0.360522 12.251 0.551394 12.251 0.750417C12.251 0.94944 12.1719 1.14031 12.0312 1.28104L6.5609 6.75042H21.2506C21.4495 6.75042 21.6403 6.82943 21.7809 6.97009C21.9216 7.11074 22.0006 7.3015 22.0006 7.50042Z" fill="#DFFCA1"/>
+    </g>
+    <defs>
+        <filter id="filter0_d_2062_300" x="0" y="0" width="26.0005" height="23.0009" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+            <feOffset dy="4"/>
+            <feGaussianBlur stdDeviation="2"/>
+            <feComposite in2="hardAlpha" operator="out"/>
+            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2062_300"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2062_300" result="shape"/>
+        </filter>
+    </defs>
+</svg>

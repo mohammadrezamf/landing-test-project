@@ -1,0 +1,591 @@
+.box {
+    border-radius: 40px;
+    background-color: var(--color-bg-light);
+    padding: 24px;
+    gap: 14px;
+}
+
+.card-title {
+    background-color: var(--color-white);
+    border-radius: 16px;
+    padding: 13px 22px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-green-light);
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.title-box {
+    gap: 8px
+}
+
+.divider {
+    margin-inline: auto;
+    height: 56px;
+    width: 637px;
+    border-right: 4px dashed var(--color-gray-border);
+    border-left: 4px dashed var(--color-gray-border);
+}
+
+.english-title {
+    font-size: 20px;
+}
+
+/*   -----------  header--sections*   --------   */
+
+.header-navbar {
+    margin: 60px 0 70px 0;
+}
+
+
+.header-subtitle {
+    margin-top: 6px;
+    margin-bottom: 4px;
+}
+
+.wavy-dotted-line {
+    margin-bottom: 22px;
+}
+
+.berger-menu-container {
+    position: relative;
+}
+
+.berger-menu-checkbox {
+    display: none;
+}
+
+/* استایل پایه — برای دکمه اصلی و آیتم‌ها */
+.berger-menu {
+    background-color: var(--color-green-light);
+    padding: 8px 20px;
+    gap: 4px;
+    border-radius: 32px;
+    width: 100%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* دکمه اصلی: hover حذف شد — هیچ تغییری موقع hover نمی‌کنه */
+
+/* وقتی منو باز شد → فقط دکمه اصلی رنگش عوض بشه */
+.berger-menu-checkbox:checked ~ .berger-menu {
+    background-color: var(--color-green-deep);
+    color: var(--color-green-light); /* یا white اگر می‌خوای سفید بشه */
+}
+
+/* hover فقط برای آیتم‌های داخل منو */
+.berger-menu-items .berger-menu:hover {
+    background-color: var(--color-green-deep);
+    color: var(--color-green-light);
+}
+
+/* نقطه فقط در آیتم‌های داخل منو موقع hover پر بشه */
+.berger-menu-items .berger-menu:hover .burger-menu-dot {
+    background-color: var(--color-green-light);
+}
+
+/* لیست آیتم‌ها */
+.berger-menu-items {
+    gap: 8px;
+    margin-top: 8px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    display: none;
+    flex-direction: column;
+}
+
+/* باز شدن منو */
+.berger-menu-checkbox:checked ~ .berger-menu-items {
+    display: flex;
+}
+
+/* نقطه سبز — حالت عادی */
+.burger-menu-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid var(--color-green-deep);
+    flex-shrink: 0;
+}
+
+/*------------ slider--------------*/
+
+.slider-box {
+    padding-top: 48px;
+    padding-bottom: 43px;
+    background-color: var(--color-white);
+
+}
+
+
+.slider-image-container {
+    gap: 24px;
+    overflow-x: auto;
+}
+
+.slider-image-box {
+    flex: 0 0 auto;
+    border: 5px solid var(--color-gray-border);
+    border-radius: 24px;
+    overflow: hidden;
+    width: 542px;
+    height: 360px;
+    position: relative;
+}
+
+.slider-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.slider-image-box > div {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 50%;
+    z-index: 2;
+    padding: 43px 0 36px 0;
+}
+
+.slider-icon-box {
+    margin-bottom: 10px;
+    width: 67px;
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-left: 10px;
+    z-index: 3;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.slider-icon-box img {
+    width: 24px;
+    height: 18px;
+    object-fit: cover;
+    display: block;
+}
+
+.slider-image-title {
+    font-size: 20px;
+    margin-right: 37px;
+    margin-bottom: 6px;
+}
+
+.slider-image-subtitle {
+    margin-right: 37px;
+}
+
+
+.slider-control-box {
+    margin-top: 32px;
+    width: fit-content;
+    gap: 6px;
+}
+
+.slider-arrow-btn {
+    width: 32px;
+    height: 32px;
+    background-color: var(--color-green-light);
+    border: none;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.slider-arrow-btn img {
+    width: 16px;
+    height: 16px;
+}
+
+.slider-indicators {
+    padding: 12px 12px;
+    background-color: var(--color-green-light);
+    border-radius: 16px;
+    gap: 6px;
+}
+
+
+.slider-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--color-white);
+}
+
+.slider-dot.active {
+    opacity: 1;
+    background-color: var(--color-green-deep);
+}
+
+/*-------------------Tab menu --------------------*/
+.tab-menu-box {
+    padding: 37px 65px 0 65px;
+    background-color: var(--color-white);
+}
+
+.tab-menu {
+    background-color: var(--color-green-light);
+    padding: 4px 4px;
+    gap: 4px;
+}
+
+.tab-item {
+    cursor: pointer;
+    gap: 4px;
+    padding: 8px 50px;
+}
+
+.tab-item.active {
+    background-color: var(--color-white);
+}
+
+.tab-item > div {
+    width: 24px;
+    height: 24px;
+}
+
+.tab-content-box {
+    margin-inline: 35px;
+    margin-top: 45px;
+}
+
+.tab-content-right {
+    width: 50%;
+}
+
+
+.tab-content-title-box {
+    gap: 11px;
+    margin-bottom: 15px;
+}
+
+
+.tab-icon-box {
+    width: 36px;
+    height: 36px;
+    padding: 7px 9px;
+    border: 1px solid var(--color-gray-secondary);
+    background-color: var(--color-bg-light);
+}
+
+.tab-content-text {
+    line-height: 30px;
+}
+
+.tab-more-button {
+    background-color: var(--color-green-deep);
+    width: fit-content;
+    margin-top: 80px;
+    margin-bottom: 58px;
+    color: var(--color-white);
+    padding: 8px 20px;
+}
+
+.tab-more-button-icon {
+    margin-right: 33px;
+    height: 15px;
+    width: 18px;
+    padding-top: 2px;
+    justify-content: center;
+}
+
+.tab-image-box {
+    height: 397px;
+    width: 300px;
+    border: 6px solid var(--color-bg-light);
+    border-bottom: none;
+    border-radius: 24px 24px 0 0;
+    position: relative;
+}
+
+.tab-image-box > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    overflow: hidden;
+    border-radius: 18px 18px 0 0;
+}
+
+/*-------------- can improved --------------*/
+
+.player-shadow-circle {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 72px;
+    height: 72px;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+#player-icon {
+    border-radius: 50%;
+    width: 54px;
+    height: 54px;
+    background-color: var(--color-green-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.player-icon img {
+    width: 24px;
+    height: 24px;
+}
+
+/*------------Form -------------*/
+.form-box {
+    background-color: var(--color-white);
+}
+
+.form-box-right {
+    flex: 2;
+    padding: 30px 74px 30px 0;
+    gap: 16px;
+}
+
+.form-box-left {
+    flex: 1;
+    background-color: var(--color-green-light);
+    padding: 112px 50px;
+    text-align: center;
+    position: relative;
+}
+
+.form-box-left > h2 {
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.form-icon-box-position {
+    position: absolute;
+    top: 45%;
+    right: -8%;
+    bottom: 50%
+}
+
+.form-icon-box {
+    padding: 6px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--color-green-light);
+}
+
+.form-filed-box {
+    width: 70%;
+    gap: 8px;
+}
+
+.form-filed-box > input {
+    border: 1px solid var(--color-gray-third);
+    padding: 10px 12px 10px 0;
+}
+
+.password-input {
+    margin-bottom: 4px
+}
+
+.form-actions {
+    margin-top: 8px;
+    gap: 8px;
+    width: 70%;
+}
+
+#register-button {
+    flex: 2;
+    background-color: var(--color-green-deep);
+    color: var(--color-white);
+    gap: 8px;
+    padding: 8px 0;
+}
+
+#cancel-button {
+    flex: 1;
+    border: none;
+    padding: 8px 0;
+}
+
+
+.form-message-box {
+    background-color: var(--color-white);
+    padding-top: 130px;
+    padding-bottom: 143px;
+}
+
+.form-message-box > button {
+    margin-top: 24px;
+    border-radius: 28px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-stroke);
+    padding: 4px 20px;
+}
+
+
+.form-success-title {
+    margin-top: 8px;
+    margin-bottom: 4px;
+}
+
+.un-success-icon {
+    width: 70px;
+    height: 70px;
+}
+
+#main-form {
+    display: flex;
+}
+
+#un-success-form ,
+#success-form {
+    display: none;
+}
+
+
+/*------ Range Slider ----------*/
+.range-slider-box {
+    padding: 40px 50px 50px;
+    background-color: var(--color-white);
+}
+
+.range-count {
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+    margin-inline: 4px;
+}
+
+.range-count::before {
+    content: '';
+    position: absolute;
+    inset: -18px;
+    background: rgba(223, 252, 161, 0.18);
+    filter: blur(18px);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.range-icon {
+    margin-right: 8px;
+}
+
+
+.range-line-box {
+    margin-top: 10px;
+    padding: 24px 18px 10px;
+    background-color: var(--color-green-light);
+    position: relative;
+}
+
+
+/* خط سفید */
+.range-track {
+    position: relative;
+    height: 4px;
+    width: 99%;
+    background: var(--color-white);
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+/* پرشدگی از راست */
+.range-fill {
+    position: absolute;
+    right: 0; /* 👈 مهم */
+    width: 11%; /* ۱۰ تا ۲۰ */
+    height: 100%;
+    background: var(--color-green-deep);
+    border-radius: 999px;
+}
+
+/* هندل روی انتهای پرشدگی */
+.range-thumb {
+    position: absolute;
+    right: 11%; /* 👈 هماهنگ با fill */
+    top: 50%;
+    width: 12px;
+    height: 12px;
+    background: var(--color-green-deep);
+    border-radius: 50%;
+    transform: translate(50%, -50%);
+}
+
+/* اعداد */
+.range-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--color-green-deep);
+    opacity: 0.8;
+}
+
+.range-label-vertical-dash {
+    width: 1px;
+    height: 5px;
+    background-color: #999;
+    z-index: 5;
+    margin-bottom: 5px
+}
+
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Gray semi-transparent */
+    visibility: hidden;
+    z-index: 99;
+}
+
+
+#popup-box {
+    width: 60%;
+    background-color: var(--color-white);
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+    visibility: hidden;
+    border-radius: var(--border-radius-xl);
+    padding: 21px 35px 38px;
+}
+
+.popup-title-box {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#close-video-icon {
+    cursor: pointer;
+}
