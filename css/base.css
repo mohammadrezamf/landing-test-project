@@ -6,6 +6,9 @@
     font-display: swap;
 }
 
+main{
+    padding-bottom: 100px;
+}
 
 *,
 ::before,
@@ -55,10 +58,6 @@ button {
     cursor: pointer;
 }
 
-.container {
-    max-width: 1024px;
-    margin-inline: auto;
-}
 
 :root {
     /* Brand colors */
@@ -160,38 +159,3 @@ button {
 }
 
 
-/* =========================
-   Layout utilities
-   ========================= */
-
-.flex {
-    display: flex;
-}
-
-.justify-between {
-    justify-content: space-between;
-}
-
-.justify-center {
-    justify-content: center;
-}
-
-.items-center {
-    align-items: center;
-}
-
-.flex-col {
-    flex-direction: column;
-}
-
-/* =========================
-   Text utilities
-   ========================= */
-
-.text-center {
-    text-align: center;
-}
-
-.margin-x-auto {
-    margin-inline: auto;
-}
