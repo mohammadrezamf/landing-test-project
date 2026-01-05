@@ -84,6 +84,12 @@
     margin: 60px 0 70px 0;
 }
 
+.header-title{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    gap:5px;
+}
 
 .header-subtitle {
     margin-top: 6px;
@@ -639,19 +645,9 @@
 @media (max-width: 1023px) {
 
 
-    /*بعذل روش کار کنم */
-    /*.berger-menu-text{*/
-    /*    display: none;*/
-    /*}*/
-
-    /*.berger-menu-container{*/
-    /*    margin-left: 50px;*/
-    /*}*/
-
     /*--------------base -----------*/
     .container {
         max-width: none;
-        margin-inline: 5px;
     }
 
     .box {
@@ -660,6 +656,41 @@
         padding: 20px;
         gap: 14px;
     }
+    .header-navbar>p{
+        margin-right: 20px;
+    }
+
+    .berger-menu-text {
+        display: none;
+    }
+
+    .berger-menu-container {
+        margin-left: 50px;
+    }
+
+    .berger-menu-items>li{
+        width:100px;
+        padding-right:20px ;
+    }
+
+    .header-title{
+        font-size: 25px;
+        margin-top:40px;
+        font-weight: 700;
+    }
+
+    .header-title>span{
+        width:40px;
+    }
+
+    .header-subtitle {
+        text-align: center;
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+
+
 
     /*    ----------tab list ------------*/
     .tab-menu-box {
@@ -668,8 +699,7 @@
     }
 
     .tab-menu {
-        flex-direction: column;
-        align-items: center;
+        overflow-x:auto ;
         gap: 12px;
         padding: 16px;
     }
@@ -677,7 +707,11 @@
     .tab-item {
         width: 100%;
         justify-content: center;
-        padding: 12px 20px;
+        padding: 5px 20px;
+    }
+
+    .tab-item>p{
+        width: 70px;
     }
 
     .tab-content-box {
@@ -704,6 +738,7 @@
     .form-box-right {
         padding: 10px 0;
         gap: 16px;
+        order:2;
     }
 
     .form-filed-box {
@@ -717,13 +752,15 @@
     .form-box-left {
         width: 100%;
         padding: 70px 0;
-        margin-top: 40px;
         position: relative;
+        order:1;
+        margin-bottom: 40px;
+        text-align: end;
     }
 
     .form-icon-box-position {
         position: absolute;
-        top: -5%;
+        top: 90%;
         right: 40%;
     }
 
@@ -740,7 +777,7 @@
         flex-direction: column;
         gap: 8px;
         margin-bottom: 12px;
-        order:2;
+        order: 2;
     }
 
     .range-icon {
@@ -756,7 +793,7 @@
     }
 
     .range-line-box {
-        order:1;
+        order: 1;
         position: relative;
         width: 150px;
         height: 320px;
